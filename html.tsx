@@ -21,6 +21,7 @@ export default (
       <meta property="article:published_time" content="" />
       <meta property="article:author" content="https://t.me/libspeedbot" />
       <meta property="telegram:channel" content="@tglibs" />
+      <meta charSet="utf-8" />
     </head>
     <body>
       <div class="article">
