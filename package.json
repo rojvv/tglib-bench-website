@@ -9,9 +9,8 @@
   },
   "scripts": {
     "dev": "wrangler dev",
-    "cf-typegen": "wrangler types",
-    "typecheck": "pnpm run cf-typegen && tsc --noEmit && tsc --project tsconfig.node.json --noEmit",
-    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit && tsc --project tsconfig.node.json --noEmit",
+    "build": "tsx build.ts",
     "deploy": "wrangler deploy",
     "update-results": "tsx update_results.ts"
   },

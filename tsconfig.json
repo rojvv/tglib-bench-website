@@ -11,7 +11,7 @@
     "strict": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["./worker-configuration.d.ts"]
+    "types": ["node"]
   },
-  "include": ["main.ts", "html.tsx", "results.ts", "libraries.ts", "worker-configuration.d.ts"]
+  "include": ["build.ts", "html.tsx", "results.ts", "libraries.ts"]
 }

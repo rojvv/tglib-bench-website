@@ -1,13 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tglib-bench-website",
-  "main": "main.ts",
   "compatibility_date": "2026-10-21",
-  "compatibility_flags": ["no_nodejs_compat", "no_nodejs_compat_v2"],
+  "build": {
+    "command": "pnpm run build",
+    "watch_dir": ["build.ts", "html.tsx", "results.ts", "results.json", "libraries.ts", "static"]
+  },
   "assets": {
-    "directory": "./static",
-    "binding": "ASSETS",
-    "run_worker_first": true
+    "directory": "./dist"
   },
   "dev": {
     "port": 3000
