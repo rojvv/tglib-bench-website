@@ -86,12 +86,7 @@ export const libraries: Library[] = [
     link: "https://github.com/EDM115/miniproto",
   },
   {
-    slug: "16_auragram",
-    name: "Auragram",
-    link: "https://github.com/irisXDR/Auragram",
-  },
-  {
-    slug: "17_grammers",
+    slug: "16_grammers",
     name: "grammers",
     link: "https://codeberg.org/Lonami/grammers",
   },
