@@ -90,4 +90,9 @@ export const libraries: Library[] = [
     name: "grammers",
     link: "https://codeberg.org/Lonami/grammers",
   },
+  {
+    slug: "17_vaegram",
+    name: "vaegram",
+    link: "https://github.com/rjriajul/vaegram",
+  },
 ];
