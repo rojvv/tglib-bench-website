@@ -23,7 +23,7 @@ export const libraries: Library[] = [
   {
     slug: "03_telethon",
     name: "Telethon",
-    link: "https://github.com/LonamiWebs/telethon",
+    link: "https://codeberg.org/Lonami/Telethon",
   },
   {
     slug: "04_tdlib",
