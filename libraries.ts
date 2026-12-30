@@ -85,4 +85,9 @@ export const libraries: Library[] = [
     name: "miniproto",
     link: "https://github.com/EDM115/miniproto",
   },
+  {
+    slug: "16_grammers",
+    name: "grammers",
+    link: "https://codeberg.org/Lonami/grammers",
+  },
 ];
